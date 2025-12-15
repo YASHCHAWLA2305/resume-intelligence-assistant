@@ -1,0 +1,9 @@
+pypdf
+python-docx
+streamlit
+requests
+pypdf
+python-docx
+sentence-transformers
+faiss-cpu
+numpy
